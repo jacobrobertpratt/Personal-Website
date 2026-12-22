@@ -3,11 +3,11 @@
 import Link from "next/link";
 
 import type { SVGProps } from "react";
-import { APP_ROOT_HREF } from "@/common";
+import { HREF_HOME } from "@/common";
 
 export function ProjectTextLink(props: SVGProps<SVGSVGElement>) {
 
-	const urlstr: string = "" + APP_ROOT_HREF + "#start_of_project_cards";
+	const urlstr: string = "" + HREF_HOME + "#start_of_project_cards";
 
 	let className = "font-bold";
 	if (("className" in props) && (typeof props.className === 'string')) {

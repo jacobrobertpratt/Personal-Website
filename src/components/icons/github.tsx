@@ -1,10 +1,11 @@
 
 import type { SVGProps } from "react";
+import { HREF_GITHUB } from "@/common";
 
 export function GitHubIcon(props: SVGProps<SVGSVGElement>) {
   return (
     <a
-      href="https://github.com/jacobrobertpratt/"
+      href={HREF_GITHUB}
       target="_blank"
       rel="noopener noreferrer"
       className="flex"
