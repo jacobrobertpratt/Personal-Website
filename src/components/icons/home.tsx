@@ -2,12 +2,12 @@
 
 import type { SVGProps } from "react";
 
-import { APP_ROOT_HREF } from "@/common"; APP_ROOT_HREF
+import { HREF_HOME } from "@/common"; HREF_HOME
 
 export function HomeIcon(props: SVGProps<SVGSVGElement>) {
 	return (
 		<a
-			href={APP_ROOT_HREF}
+			href={HREF_HOME}
 			className="flex items-center justify-center"
 		>
 			<svg

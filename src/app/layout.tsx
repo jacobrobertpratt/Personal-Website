@@ -3,6 +3,7 @@ import "./globals.css";
 
 import { Section } from "@/components/section";
 import Header from "@/components/header";
+import Footer from "@/components/footer";
 
 export default function RootLayout({
     children,
@@ -15,11 +16,13 @@ export default function RootLayout({
 
                 <Header />
 
+                <Section />
+
                 <main className="min-h-screen min-w-full" >{children}</main>
 
                 <Section />
-                {/* <Footer /> */}
 
+                <Footer />
 
             </body>
         </html >

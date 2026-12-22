@@ -3,11 +3,11 @@
 import Link from "next/link";
 import type { SVGProps } from "react";
 
-import { APP_PROJ_ID, APP_ROOT_HREF } from "@/common";
+import { HREF_PROJECTS, HREF_HOME } from "@/common";
 
 
 export function FolderIcon(props: SVGProps<SVGSVGElement>) {
-	const urlhref: string = APP_ROOT_HREF + "#" + APP_PROJ_ID;
+	const urlhref: string = HREF_HOME + "#" + HREF_PROJECTS;
 	return (
 		<Link
 			href={urlhref}

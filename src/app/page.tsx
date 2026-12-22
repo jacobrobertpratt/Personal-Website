@@ -5,7 +5,7 @@ import ProjectCard from "@/components/cards/project";
 
 import image_hopf_act_crop from '@/app/[projects]/thesis/images/hopf_activation_function_crop.png'
 
-import { APP_PROJ_ID } from "@/common";
+import { HREF_PROJECTS } from "@/common";
 
 function LandingSection() {
     return (<Section />);
@@ -17,7 +17,7 @@ function ProjectCardsList() {
 
     return (
         <div
-            id={APP_PROJ_ID}
+            id={HREF_PROJECTS}
             className="flex flex-col items-center justify-center w-3/4 h-96 space-t-24">
             <ProjectCard
                 href="./projects/thesis"

@@ -2,11 +2,12 @@
 
 import Link from "next/link";
 import type { SVGProps } from "react";
+import { HREF_LINKEDIN } from "@/common";
 
 export function LinkedInIcon(props: SVGProps<SVGSVGElement>) {
 	return (
 		<Link
-			href="https://www.linkedin.com/in/jacobrobertpratt/"
+			href={HREF_LINKEDIN}
 			target="_blank"
 			rel="noopener noreferrer"
 			className="flex"
