@@ -96,7 +96,7 @@ export default function Header() {
                 }
             }}
         >
-            <div className="relative mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-6">
+            <div className="relative mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-6 bg-inherit">
 
                 {/* Website Title */}
                 <Link
@@ -158,7 +158,7 @@ export default function Header() {
                     ))}
                 </nav>
 
-                {/* Mobile Dropdown Navigation */}
+                {/* Mobile Navigation - Dropdown */}
                 <nav
                     ref={menuRef}
                     id="mobile-navigation"
@@ -167,7 +167,7 @@ export default function Header() {
                     className={`
                         absolute right-6 top-full w-48
                         grid rounded-b-md border border-gray-300
-                        bg-gray-50 shadow-md
+                        bg-inherit shadow-md
                         transition-[grid-template-rows,opacity,visibility]
                         duration-300 ease-in-out
                         motion-reduce:transition-none
