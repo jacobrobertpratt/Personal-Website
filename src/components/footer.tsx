@@ -1,5 +1,5 @@
 
-import { HREF_NAV_LIST } from "@/common"
+import { APP_MAIN_TITLE, HREF_NAV_LIST } from "@/common"
 
 export default function Footer() {
     return (
@@ -8,8 +8,7 @@ export default function Footer() {
 
                 {/* Copyright */}
                 <p className="text-center">
-                    © {new Date().getFullYear()} Your Name.
-                    All rights reserved.
+                    © {new Date().getFullYear()} {APP_MAIN_TITLE}
                 </p>
 
                 {/* Social Media */}
