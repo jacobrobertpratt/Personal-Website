@@ -5,6 +5,10 @@ export var APP_MAIN_TITLE: string = "Jacob Robert Pratt";
 
 // export var APP_ROOT_HREF: string = "/";
 export var APP_ROOT_HREF: string = "https://www.jacobrobertpratt.com/";
+if (process.env.NODE_ENV === 'development') {
+    APP_ROOT_HREF = "http://localhost:3000/";
+
+}
 // export var APP_ROOT_HREF: string = "http://localhost:3000/";
 export var APP_PROJ_ID: string = "main_proj_card_list";
 
@@ -14,7 +18,6 @@ export var APP_PROJ_ID: string = "main_proj_card_list";
 // Used for client side routing
 import path from 'path';
 export const PATH_ROOT_APP = path.join(process.cwd(), "app");
-
 
 /** ---------------------- STYLES ---------------------- **/
 

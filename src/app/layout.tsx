@@ -2,7 +2,7 @@
 import "./globals.css";
 
 import { Section } from "@/components/section";
-import Header from "@/components/header/header";
+import Header from "@/components/header";
 
 export default function RootLayout({
     children,

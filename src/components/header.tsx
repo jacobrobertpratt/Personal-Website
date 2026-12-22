@@ -1,10 +1,10 @@
 
 import { APP_MAIN_TITLE } from "@/common";
 
-import { HomeIcon } from "../icons/home";
-import { GitHubIcon } from "../icons/github";
-import { LinkedInIcon } from "../icons/linkedin";
-import { FolderIcon } from "../icons/folder";
+import { HomeIcon } from "./icons/home";
+import { GitHubIcon } from "./icons/github";
+import { LinkedInIcon } from "./icons/linkedin";
+import { FolderIcon } from "./icons/folder";
 
 function LeftHeader({ ...props }) {
     return (
